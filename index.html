@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Шәкәрім Құдайбердіұлы: «Жастарға» өлеңі — 8-сынып Презентациясы</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Негізгі фон: қазақы оюлы ашық көгілдір сурет -->
+  <div class="bg-ornament-layer"></div>
+  <div class="bg-overlay-soft"></div>
+
+  <!-- Жоғарғы басқару панелі (HUD) -->
+  <header class="top-nav">
+    <div class="nav-left">
+      <span class="badge-grade">8-сынып • Қазақ әдебиеті</span>
+      <span class="lesson-topic">Шәкәрім Құдайбердіұлы: «Жастарға» өлеңі</span>
+    </div>
+    <div class="nav-center">
+      <span id="slide-indicator" class="slide-indicator">1 / 10</span>
+    </div>
+    <div class="nav-right">
+      <a href="https://shakarim-eryx.vercel.app/" target="_blank" class="quiz-btn-link" title="Интерактивті квизді ашу">
+        🎮 Ой қозғау квизі
+      </a>
+      <button id="btn-fullscreen" class="icon-btn" title="Толық экран (F11)">⛶</button>
+      <button id="btn-overview" class="icon-btn" title="Барлық слайдтар тізімі">☰</button>
+    </div>
+  </header>
+
+  <!-- Прогресс жолағы -->
+  <div class="progress-bar-container">
+    <div id="progress-bar" class="progress-bar"></div>
+  </div>
+
+  <!-- СЛАЙДТАР КОНТЕЙНЕРІ -->
+  <main class="presentation-stage">
+
+    <!-- 1-СЛАЙД: ТИТУЛ -->
+    <section class="slide active" data-slide="1">
+      <div class="slide-card glass-card title-card">
+        <div class="title-layout">
+          <div class="title-text-col">
+            <span class="sub-badge">Абайдың асыл шәкірті • ХІХ-ХХ ғ. қазақ әдебиеті</span>
+            <h1 class="main-title">Шәкәрім Құдайбердіұлы шығармашылығы</h1>
+            <h2 class="sub-title">«Жастарға» өлеңі: тағылым, ақыл және ар-ұждан</h2>
+            
+            <div class="epigraph-box">
+              <p class="epigraph-quote">«Ақыл, білім осындай ар жақтарлық,<br>Айласыз, өтіріксіз жан сақтарлық!<br>Үзіп-жұлып ұятсыз атанбай-ақ,<br>Ақылмен жол табалық ел бастарлық!»</p>
+              <span class="epigraph-author">— Шәкәрім Құдайбердіұлы</span>
+            </div>
+
+            <div class="lesson-meta-grid">
+              <div class="meta-item">
+                <span class="meta-label">Пән:</span>
+                <span class="meta-val">Қазақ әдебиеті</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Сынып:</span>
+                <span class="meta-val">8-сынып</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Сабақ түрі:</span>
+                <span class="meta-val">Талдау, ой қозғау, зерттеу</span>
+              </div>
+            </div>
+          </div>
+          <div class="title-img-col">
+            <div class="portrait-frame">
+              <img src="images/shakarim.png" alt="Шәкәрім Құдайбердіұлы" class="portrait-img">
+              <div class="portrait-caption">
+                <strong>Шәкәрім Құдайбердіұлы</strong>
+                <span>(1858 – 1931 жж.)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-СЛАЙД: ОЙ ҚОЗҒАУ (ВЕРСЕЛЬ СІЛТЕМЕСІМЕН) -->
+    <section class="slide" data-slide="2">
+      <div class="slide-card glass-card">
+        <div class="card-header">
+          <span class="section-tag">I кезең • Қызығушылықты ояту</span>
+          <h2>Ой қозғау: Заман сыны және жастар мұраты</h2>
+        </div>
+        <div class="two-col-grid">
+          <div class="content-col">
+            <div class="info-alert">
+              <h3>💡 Оқушыларға қойылатын проблемалық сұрақтар:</h3>
+              <ul class="styled-list">
+                <li><strong>Ақын үні:</strong> Шәкәрім жастарға арнаған өлеңінде неліктен <em>«Мына заман көрсетер бізге тарлық!»</em> деп дабыл қағады? Бұл заман талабы ма, әлде қоғам дерті ме?</li>
+                <li><strong>Абай тағылымы:</strong> Не себепті ақын өзге үлкендерден гөрі жалғыз Абайдың соңынан еруге, одан бата мен білім алуға шақырады?</li>
+                <li><strong>Өнер мен алдау:</strong> Бүгінгі заманда айла мен өтірікті «ептілік», «пысықтық» деп санайтындарға Шәкәрім өлеңі қандай тосқауыл қояды?</li>
+              </ul>
+            </div>
+          </div>
+          <div class="content-col">
+            <div class="interactive-promo-box">
+              <div class="promo-badge">Электронды тақтада ойнату</div>
+              <h3>Интерактивті ой қозғау викторинасы</h3>
+              <p>Оқулықтағы сұрақтар мен тың ойларды топпен немесе жеке талқылауға арналған 15 суретті квиз алаңы:</p>
+              
+              <div class="link-card-box">
+                <div class="link-icon">🌐</div>
+                <div class="link-info">
+                  <span class="link-title">Шәкәрім викторинасы (Vercel):</span>
+                  <a href="https://shakarim-eryx.vercel.app/" target="_blank" class="live-url">https://shakarim-eryx.vercel.app/</a>
+                </div>
+              </div>
+
+              <a href="https://shakarim-eryx.vercel.app/" target="_blank" class="action-btn-large">
+                ▶ Викторинаны тікелей ашу (Vercel)
+              </a>
+              <span class="link-note">*Сілтемені басу арқылы ойынды бөлек терезеде электронды тақтаға шығара аласыз.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-СЛАЙД: ӨМІРІ МЕН ТАҒЫЛЫМЫ -->
+    <section class="slide" data-slide="3">
+      <div class="slide-card glass-card">
+        <div class="card-header">
+          <span class="section-tag">II кезең • Жаңа білім</span>
+          <h2>Шәкәрім Құдайбердіұлы: Өмір жолы және даналық баспалдақтары</h2>
+        </div>
+        <div class="three-col-cards">
+          <div class="feature-card">
+            <div class="card-num">01</div>
+            <h3>Ата тәрбиесі мен балалық шақ</h3>
+            <p>1858 жылы Шығыс Қазақстан облысы, Абай ауданында туған. Әкесі Құдайберді ерте дүние салған соң, атасы Құнанбайдың бауырында еркін, бетінен қақпай өседі. «Мұтылғанның өмірі» өлеңінде жетімдік сылтауымен жүйелі ғылымсыз қалғанына өкінсе де, 7 жасынан сөзге бейім зерек болып өсті.</p>
+          </div>
+          <div class="feature-card highlighted-border">
+            <div class="card-num">02</div>
+            <h3>Ұлы Абайдың мектебі мен қамқорлығы</h3>
+            <p>Абай Шәкәрімнің ерекше зеректігін көріп, өз баурына алды. Ақын молда сабағынан бөлек орысша үйреніп, домбыра, гармонь тартуды, ән жазуды, саятшылық пен сурет салуды меңгерді. Абайдың жетекшілігімен әлемдік кітаптарды оқып, ой-өрісі тереңдеді.</p>
+          </div>
+          <div class="feature-card">
+            <div class="card-num">03</div>
+            <h3>1905–1906 жж. сапар және ғалымдық қыры</h3>
+            <p>Шәкәрім 1905–1906 жылдары Меккеге қажылыққа барып, Араб, Түрік, Еуропа елдерін аралады. Стамбұлдың әйгілі кітапханаларында айлап отырып ғылыми мұраларды зерттеді. Хафиз, Физулимен қатар Пушкин, Толстой шығармаларын терең игеріп, қазақ тіліне шебер аударды.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-СЛАЙД: «ЖАСТАРҒА» ӨЛЕҢІНІҢ ИДЕЯЛЫҚ МАЗМҰНЫ -->
+    <section class="slide" data-slide="4">
+      <div class="slide-card glass-card">
+        <div class="card-header">
+          <span class="section-tag">III кезең • Мәтінмен жұмыс</span>
+          <h2>«Жастарға» өлеңінің идеялық-философиялық өзегі (1897 жыл)</h2>
+        </div>
+        <div class="two-col-grid">
+          <div class="content-col">
+            <div class="text-block">
+              <h3 class="block-title">Өлеңнің жазылу мақсаты мен тарихи сипаты:</h3>
+              <p>1897 жылы жазылған бұл шығарма — Шәкәрімнің алғашқы күрделі туындыларының бірі. Ақын өзін ұлы ұстазы Абай дәстүрін жалғастырушы ретінде көрсетіп, жастарды надандық ұйқысынан оятуға, ескі кертартпа әдеттерден арылуға үндейді.</p>
+              
+              <div class="quote-callout">
+                «Пұлы өтсе, үміті бар қуанбақтан,<br>
+                Еңбегім жанды ғой деп жұбанбақтан.<br>
+                Абай кетсе, осы елде кім қалады,<br>
+                Не табамыз наданнан сұранбақтан?»
+              </div>
+            </div>
+          </div>
+          <div class="content-col">
+            <div class="concept-boxes">
+              <div class="concept-item">
+                <span class="c-icon">💎</span>
+                <div>
+                  <strong>Абай білімі — «асыл пұл (қазына)»</strong>
+                  <p>Шәкәрім Абай даналығын баға жетпес жауһарға теңейді. Замандастары бағаламаған бұл асылды дер кезінде жастар үйренбесе, рухани жұтаң күйде қаламыз деп ескертеді.</p>
+                </div>
+              </div>
+              <div class="concept-item">
+                <span class="c-icon">⚖️</span>
+                <div>
+                  <strong>«Ғадалат» (Әділдік) пен таза ақыл</strong>
+                  <p>Өлеңдегі ең негізгі ұғым — ғадалат. Ақын кез келген білім мен өнер тек әділдік пен ар-ұждан заңына қызмет етуі керек деген тұжырым жасайды.</p>
+                </div>
+              </div>
+              <div class="concept-item">
+                <span class="c-icon">🛡️</span>
+                <div>
+                  <strong>Шындық жолындағы табандылық</strong>
+                  <p>«Арамдықпен, алдаумен күн өткізбей, / Өтірікке өлгенше, шынға өлелік» деп, арсыздық пен арам пайдадан шыншыл өмірді биік қояды.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-СЛАЙД: ӨЛЕҢ МАЗМҰНЫНА 4 ТАРМАҚТЫ ТОЛЫҚ ЖОСПАР -->
+    <section class="slide" data-slide="5">
+      <div class="slide-card glass-card">
+        <div class="card-header">
+          <span class="section-tag">IV кезең • Дәптермен жұмыс</span>
+          <h2>«Жастарға» өлеңінің мазмұндық жоспары (4 тармақ)</h2>
+        </div>
+        <div class="plan-grid">
+          <div class="plan-card">
+            <div class="plan-step">1-тармақ</div>
+            <h3>Өмірден тура жол іздеу және адал еңбекке шақыру</h3>
+            <p>Жастарға зорлықсыз, арам айласыз адал мал табу жолын көрсету; өшпес өмір мен түгесілмес рухани байлық беретін даналық қайнарын іздеуге үндеу.</p>
+            <div class="plan-quote">«Кел, жастар, біз бір түрлі жол табалық, / Арам айла, зорлықсыз мал табалық...»</div>
+          </div>
+
+          <div class="plan-card">
+            <div class="plan-step">2-тармақ</div>
+            <h3>Абай даналығын тану және рухани ұстазға ілесу</h3>
+            <p>Қазақ даласындағы жалғыз шын ғалым Абай екенін айтып, оның қадірін білмеген ортаны сынау; жастарды Абайдан бата алып, өнер мен ғылым үйренуге шақыру.</p>
+            <div class="plan-quote">«Жүз айтқанмен, өзгенің бәрі надан, / Жалыналық Абайға, жүр, баралық!»</div>
+          </div>
+
+          <div class="plan-card">
+            <div class="plan-step">3-тармақ</div>
+            <h3>Қоғамдық дерттерден, жалған «өнерден» жирену</h3>
+            <p>Айла, өтірік, арсыздық пен ұрлық-қарлықты өнер санайтын надан үлкендердің қылығынан аулақ болу; жаңа заманның талабына сай білім мен ақылды серік ету.</p>
+            <div class="plan-quote">«Айла, өтірік, арсыздық өнер емес, / Мен де анаудай болсам деп таласарлық...»</div>
+          </div>
+
+          <div class="plan-card">
+            <div class="plan-step">4-тармақ</div>
+            <h3>Ақыл, жүрек және ғадалат (әділдік) бірлігі</h3>
+            <p>Мидағы ой мен парасатты жүрек сүзгісінен өткізіп, ар-ұждан сақтау; ел бастайтын көшбасшы жастардың тек әділ, таза іспен көрінуін мұрат ету.</p>
+            <div class="plan-quote">«Ақ жүректің ғадалат қылған ісін, / Қабылдауға қызығып қозғалалық!..»</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6-СЛАЙД: ӨЛЕҢГЕ ҚҰРЫЛЫМДЫҚ ТАЛДАУ (КЕСТЕ ҮЛГІСІ БОЙЫНША) -->
+    <section class="slide" data-slide="6">
+      <div class="slide-card glass-card">
+        <div class="card-header">
+          <span class="section-tag">V кезең • Әдеби-теориялық талдау</span>
+          <h2>«Жастарға» өлеңіне құрылымдық талдау (Оқулық үлгісі)</h2>
+        </div>
+        <div class="analysis-table-wrapper">
+          <table class="analysis-table">
+            <thead>
+              <tr>
+                <th style="width: 25%;">Талдау көрсеткіштері</th>
+                <th style="width: 75%;">Талдау мазмұны және нақты дәлелдер</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Тақырыбы:</strong></td>
+                <td>Заман талабы, жастарды ғылым-білімге, адалдыққа, парасаттылыққа және Абай мектебінен үлгі алуға үндеу.</td>
+              </tr>
+              <tr>
+                <td><strong>Идеясы:</strong></td>
+                <td>Надандық пен арамдықтан арылып, ақыл мен ақ жүректің әділдігіне («ғадалатына») сүйену арқылы елге пайдалы тұлға болу.</td>
+              </tr>
+              <tr>
+                <td><strong>Буын саны:</strong></td>
+                <td><strong>11 буынды</strong> өлең өлшемі (қазақ поэзиясындағы дәстүрлі қара өлең үлгісі). Мәселен: <em>Кел, жас-тар, біз бір түр-лі жол та-ба-лық</em> (11 буын).</td>
+              </tr>
+              <tr>
+                <td><strong>Бунақ саны:</strong></td>
+                <td>Әр тармақ <strong>3 бунақтан</strong> тұрады. Бунақталу құрылымы: <strong>4 + 3 + 4 = 11</strong> немесе <strong>3 + 4 + 4 = 11</strong> буын.</td>
+              </tr>
+              <tr>
+                <td><strong>Тармақ және шумақ:</strong></td>
+                <td>Әр шумақ <strong>4 тармақтан</strong> (жолдан) құралған, жалпы өлең көлемі оқулық нұсқасында 12 шумақтан тұрады.</td>
+              </tr>
+              <tr>
+                <td><strong>Ұйқас түрі:</strong></td>
+                <td><strong>Шұбыртпалы ұйқас</strong> (а - а - а - а) және ішінара қара өлең ұйқасы (а - а - б - а). Мысалы: <em>табалық (а) – табалық (а) – берерлік (а) – табалық (а)</em>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7-СЛАЙД: СӨЗДІКПЕН ЖҰМЫС ЖӘНЕ ТІЛДІК ҚОР -->
+    <section class="slide" data-slide="7">
+      <div class="slide-card glass-card">
+        <div class="card-header">
+          <span class="section-tag">VI кезең • Сөздікпен жұмыс</span>
+          <h2>Сөздік және көркемдік ерекшеліктер (Троптар)</h2>
+        </div>
+        <div class="two-col-grid">
+          <div class="content-col">
+            <h3 class="block-title">📖 Мәтіндегі түсіндірме сөздік:</h3>
+            <div class="vocab-card">
+              <div class="vocab-entry">
+                <span class="vocab-word">Ғадалат (араб.)</span>
+                <span class="vocab-def">— әділ, әділеттілік, турашылдық. Өлеңдегі түйін: ақ жүректің әділ шешімі.</span>
+              </div>
+              <div class="vocab-entry">
+                <span class="vocab-word">Пұл</span>
+                <span class="vocab-def">— ақша, тауар, құнды қазына. Өлеңде Абайдың ғылымы мен данышпандығының баламасы.</span>
+              </div>
+              <div class="vocab-entry">
+                <span class="vocab-word">Ғибрат</span>
+                <span class="vocab-def">— үлгі, өнеге, сабақ аларлық өмірлік тәжірибе.</span>
+              </div>
+              <div class="vocab-entry">
+                <span class="vocab-word">Шапқатлы / шапағат</span>
+                <span class="vocab-def">— мейірім, қайырымдылық, адамгершілік жылу.</span>
+              </div>
+            </div>
+          </div>
+          <div class="content-col">
+            <h3 class="block-title">🎨 Көркемдегіш құралдар:</h3>
+            <div class="vocab-card">
+              <div class="vocab-entry">
+                <span class="vocab-word">Метафора:</span>
+                <span class="vocab-def"><em>«Асыл пұл», «Ой-тамыр жол салалық»</em> — білімді қымбат байлыққа, ойлауды тіршілік тамырына теңеу.</span>
+              </div>
+              <div class="vocab-entry">
+                <span class="vocab-word">Эпитеттер:</span>
+                <span class="vocab-def"><em>«Өшпес өмір», «таусылмас мал», «шын ғалым», «ақ жүрек»</em> — сөз әсерін күшейту.</span>
+              </div>
+              <div class="vocab-entry">
+                <span class="vocab-word">Антитеза (шендестіру):</span>
+                <span class="vocab-def"><em>Ғылым ↔ надандық, әділдік ↔ ұрлық-қарлық, шындық ↔ өтірік</em> арасындағы күрес.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8-СЛАЙД: ОЙ ТОЛҒАУ (БОСТАРЛЫҚ МӘСЕЛЕСІ) -->
+    <section class="slide" data-slide="8">
+      <div class="slide-card glass-card">
+        <div class="card-header">
+          <span class="section-tag">VII кезең • Өзіндік ой толғау</span>
+          <h2>Ой толғау: «Сендер өздеріңді кімнің алдында борыштармыз деп ойлайсыңдар?»</h2>
+        </div>
+        <div class="duty-grid">
+          <div class="duty-card">
+            <div class="duty-icon">👨‍👩‍👧‍👦</div>
+            <h3>Ата-ана алдындағы борыш</h3>
+            <p>Мәпелеп өсірген, жақсы тәрбие мен білім берген ата-ананың үмітін ақтау, қартайғанда қамқор болу, абыройлы перзент атану.</p>
+          </div>
+          <div class="duty-card">
+            <div class="duty-icon">🇰🇿</div>
+            <h3>Отан мен ұлт алдындағы борыш</h3>
+            <p>Бабалар қалдырған кең байтақ жерді қорғау, мемлекеттің өсіп-өркендеуіне, бәсекеге қабілетті болуына адал еңбекпен үлес қосу.</p>
+          </div>
+          <div class="duty-card">
+            <div class="duty-icon">📚</div>
+            <h3>Ұстаздар мен даналар алдындағы борыш</h3>
+            <p>Абай мен Шәкәрім бастаған ұлы ағартушылардың аманатын арқалау, білім үйреткен ұстаздардың еңбегін бағалап, ізгі жолын жалғастыру.</p>
+          </div>
+          <div class="duty-card">
+            <div class="duty-icon">❤️</div>
+            <h3>Ар-ұждан мен жеке тұлғалық борыш</h3>
+            <p>Шәкәрім айтқан «Үш анықтың» бірі — <em>Ар білімі</em>. Ешқашан өз ар-намысыңды сатпау, өтірік пен арамдықтан бойды таза ұстау.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9-СЛАЙД: ҒАЛЫМДАРДЫҢ ШӘКӘРІМ ТУРАЛЫ ОЙ-ПІКІРЛЕРІ -->
+    <section class="slide" data-slide="9">
+      <div class="slide-card glass-card">
+        <div class="card-header">
+          <span class="section-tag">VIII кезең • Бағалау және тану</span>
+          <h2>Шәкәрім туралы ғалымдар мен қаламгерлердің ой-пікірлері</h2>
+        </div>
+        <div class="quotes-grid">
+          <div class="critic-card">
+            <div class="critic-quote">«Шәкәрім — өз өмірін өзі жазып кеткен адам. Оның шығармалары — қазақ халқының рухани өмірінің айнасы, ар-ұждан тазалығының үлгісі.»</div>
+            <div class="critic-author">Қайым Мұқаметханов (Абайтанушы-ғалым)</div>
+          </div>
+
+          <div class="critic-card">
+            <div class="critic-quote">«Шәкәрім Құдайбердіұлы — ХІХ ғасырдың екінші жартысы мен ХХ ғасыр басындағы ұлы Абай дәстүрін жалғастырушы, жаңашыл поэзияның асқар шыңы.»</div>
+            <div class="critic-author">Шәмшиябану Сәтбаева (Әдебиеттанушы-ғалым)</div>
+          </div>
+
+          <div class="critic-card">
+            <div class="critic-quote">«Абайды көп толғантқан оқу, ғылым-ағарту ісі, алға — болашаққа қарау Шәкәрім поэзиясында түгелге дерлік өріс табады.»</div>
+            <div class="critic-author">Мүсілім Базарбаев (Филология ғылымдарының докторы)</div>
+          </div>
+
+          <div class="critic-card">
+            <div class="critic-quote">«Абайдың дәстүрін ақындық өнерде, азаматтық ой-толғамда ең бірінші болып биікке көтерген — дарынды інісі Шәкәрім еді.»</div>
+            <div class="critic-author">Мұхтар Әуезов (Заңғар жазушы)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10-СЛАЙД: ҮЙ ТАПСЫРМАСЫ ЖӘНЕ БАҒАЛАУ -->
+    <section class="slide" data-slide="10">
+      <div class="slide-card glass-card">
+        <div class="card-header">
+          <span class="section-tag">IX кезең • Қорытынды және үй тапсырмасы</span>
+          <h2>Бағалау және рефлексия: Сабақты қорыту</h2>
+        </div>
+        <div class="two-col-grid">
+          <div class="content-col">
+            <div class="homework-card">
+              <span class="hw-tag">Үй тапсырмасы</span>
+              <h3>«Шәкәрім – ұлт мақтанышы» тақырыбында эссе жазу (80-100 сөз)</h3>
+              <p><strong>Бағалау критерийлері мен дескрипторлар:</strong></p>
+              <ul class="styled-list">
+                <li>Шәкәрімнің ақындық және ойшылдық қырын жан-жақты ашу;</li>
+                <li>«Жастарға» өлеңіндегі ғадалат, білім, ар-ұждан идеяларымен байланыстыру;</li>
+                <li>Жеке көзқарасын нақты мысалдармен дәйектеп, көркем тілмен жеткізу;</li>
+                <li>Өлеңнен 2 шумақты жатқа мәнерлеп оқуға дайындалу.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="content-col">
+            <div class="reflection-card">
+              <span class="hw-tag" style="background:#e0f2fe; color:#0369a1;">Кері байланыс</span>
+              <h3>«3-2-1» рефлексиясы:</h3>
+              <div class="ref-item">
+                <span class="ref-num">3</span>
+                <span>Бүгінгі сабақтан алған ең маңызды 3 мәлімет;</span>
+              </div>
+              <div class="ref-item">
+                <span class="ref-num">2</span>
+                <span>Өзім үшін түйген 2 құнды қасиет немесе өсиет;</span>
+              </div>
+              <div class="ref-item">
+                <span class="ref-num">1</span>
+                <span>Болашақта өмірлік ұстаным ететін 1 басты қағида.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Төменгі басқару пернелері (Controls) -->
+  <footer class="bottom-controls">
+    <button id="btn-prev" class="nav-control-btn">← Алдыңғы</button>
+    <div class="dots-container" id="dots-container"></div>
+    <button id="btn-next" class="nav-control-btn primary">Келесі →</button>
+  </footer>
+
+  <!-- Слайдтар мазмұны модальді терезесі (Overview Modal) -->
+  <div id="overview-modal" class="overview-modal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3>Барлық слайдтар тізімі (10 слайд)</h3>
+        <button id="btn-close-modal" class="close-btn">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-slide-list"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
